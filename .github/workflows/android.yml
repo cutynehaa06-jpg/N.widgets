@@ -31,6 +31,9 @@ jobs:
         with:
           gradle-version: "8.11.1"
 
+      - name: Remove non-resource font README
+        run: rm -f NothingDotWidgets/app/src/main/res/font/README.txt
+
       - name: Build debug and release APKs
         run: gradle -p NothingDotWidgets assembleDebug assembleRelease
 
